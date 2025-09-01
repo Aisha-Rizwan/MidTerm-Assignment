@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Destinations - Travel Guide</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <style>
+    #map {
+      height: 400px;
+      width: 100%;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <h1>Travel Guide <sup>&reg;</sup></h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="tips.html">Tips</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  
+  <div id="destination-div">
+    <h1>Choose your destination.</h1>
+  </div>
+    
+  <!-- Map Div -->
+  <div id="map"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>
+    // Initialize the map
+    var map = L.map('map').setView([51.505, -0.09], 5); // Centered on Europe
+
+    // Add OpenStreetMap tiles
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '© <a href="https://www.openstreetmap.org/">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    // Add a marker
+    L.marker([51.505, -0.09]).addTo(map)
+      .bindPopup("<b>Hello Traveller!</b><br>Welcome to London.")
+      .openPopup();
+  </script>
+
+  <footer>
+
+    <p>&copy; 2025 International Travelling Guide</p>
+    <br>
+    <p>Wow! You are already here.
+      Very happy to show you my first live website.
+      <br>
+      Hope you will like to connect with me by just clicking on these links.
+      <br>
+      <a href="https://www.linkedin.com/in/aisha-rizwan-a216732bb" class="footer-links" target="_blank">My LinkedIn</a>
+      <br>
+      <a href="https://github.com/Aisha-Rizwan" class="footer-links" target="_blank">My GitHub</a>
+      <br>
+      <a href="https://www.reddit.com/user/Aisha-Rizwan317" class="footer-links" target="_blank">My Reddit</a>
+      <br>
+      <a href="" class="footer-links" target="_blank">My Twitter</a> 
+      <br>
+      <a href="mailto:aisharizwan317@gmail.com" class="footer-links" target="_blank">aisharizwan317@gmail.com</a>
+    </p>
+  </footer>
+</body>
+</html>
